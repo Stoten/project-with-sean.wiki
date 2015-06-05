@@ -1,5 +1,3 @@
-# Tentative Schedule
-
 6/10 -  
 6/17 -  
 6/24 - prototype  
