@@ -1,7 +1,6 @@
 # Tentative Schedule
 
-
-6/10 - 
+6/10 -  
 
 6/17 - 
 
