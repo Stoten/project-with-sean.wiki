@@ -8,4 +8,4 @@
 7/15 - movement (player, monsters)  
 7/22 - art assets, mechanics/balance  
 7/29 - art/audio assets, mechanics/balance  
-8/5 - finished  
+8/05 - finished  
