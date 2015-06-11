@@ -17,6 +17,11 @@ https://wiki.unrealengine.com/Videos?series=PLZlv_N0_O1ga2b_ZaJoaR5dLHOFw4-MMl
 
 https://www.youtube.com/playlist?list=PLTfMG1EpxB2di3vuPRuZ7KAJPEvrrV9AU  
 
+### Random Map Generation  
+
+https://forums.unrealengine.com/showthread.php?3454-Map-Generator-Please-Critique  
+https://forums.unrealengine.com/showthread.php?7593-Map-Generator-2-0-Please-Critique
+
 ### Documentation
 
 https://docs.unrealengine.com/latest/INT/Programming/  
