@@ -17,6 +17,10 @@ https://wiki.unrealengine.com/Videos?series=PLZlv_N0_O1ga2b_ZaJoaR5dLHOFw4-MMl
 
 ***
 
+### 2D Game Tutorials  
+
+https://www.youtube.com/playlist?list=PLTfMG1EpxB2di3vuPRuZ7KAJPEvrrV9AU  
+
 ### Documentation
 
 https://docs.unrealengine.com/latest/INT/Programming/
