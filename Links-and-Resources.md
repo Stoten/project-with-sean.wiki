@@ -6,13 +6,13 @@ http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-par
 ***
 
 # Video Tutorials for Visual Scripting with Blueprint
-### Intro to Blueprint -  
+#### Intro to Blueprint -  
 https://wiki.unrealengine.com/Videos?series=PLZlv_N0_O1gbYMYfhhdzfW1tUV4jU0YxH
 
-### Blueprint Networking - 
+#### Blueprint Networking - 
 https://wiki.unrealengine.com/Videos?series=PLZlv_N0_O1gYwhBTjNLSFPRiBpwe5sTwc
 
-### Blueprint Essentials - 
+#### Blueprint Essentials - 
 https://wiki.unrealengine.com/Videos?series=PLZlv_N0_O1ga2b_ZaJoaR5dLHOFw4-MMl
 
 ***
