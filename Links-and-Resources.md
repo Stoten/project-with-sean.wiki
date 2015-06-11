@@ -1,5 +1,7 @@
 # Github How-To 
-http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1
+http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1  
+
+![Command Distinctions](http://i.stack.imgur.com/MgaV9.png)
 
 # Video Tutorials for Visual Scripting with Blueprint
 ## Intro to Blueprint -  
