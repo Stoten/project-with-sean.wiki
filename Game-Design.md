@@ -9,7 +9,7 @@ chemical experimentation
 ###Image Resolutions
 
 Target Phone Resolution: 1280 x 720  
-Map Tiles: 64 x 64  
+Map Tile: 64 x 64  
 Player/Creep: 64 x 64  
 Town: 256 x 256   
 Item: 32 x 32   
