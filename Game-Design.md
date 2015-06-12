@@ -6,7 +6,7 @@ cyborgs/robots
 necromancers/undead  
 chemical experimentation  
 
-###Images
+###Image Resolutions
 
 Target Phone Resolution: 1280 x 720  
 Map Tiles: 64 x 64  
