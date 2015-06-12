@@ -13,6 +13,10 @@ https://wiki.unrealengine.com/Videos?series=PLZlv_N0_O1gYwhBTjNLSFPRiBpwe5sTwc
 Blueprint Essentials -  
 https://wiki.unrealengine.com/Videos?series=PLZlv_N0_O1ga2b_ZaJoaR5dLHOFw4-MMl  
 
+### Using C++  
+
+https://wiki.unrealengine.com/First_Person_Shooter_C%2B%2B_Tutorial
+
 ### 2D Game Tutorials  
 
 https://www.youtube.com/playlist?list=PLTfMG1EpxB2di3vuPRuZ7KAJPEvrrV9AU  
@@ -35,5 +39,4 @@ https://docs.unrealengine.com/latest/INT/Programming/
 ### Art  
 
 Tile Maps - https://www.youtube.com/watch?v=MFvsRvo_78Y  
-
 
