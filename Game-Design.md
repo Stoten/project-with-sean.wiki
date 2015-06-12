@@ -1,4 +1,4 @@
-###Heroes/Units 
+###Hero/Unit Concepts  
 
 3 Factions, 3 Heroes each, 5 units each
 
