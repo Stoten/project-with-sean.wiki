@@ -24,6 +24,7 @@ https://forums.unrealengine.com/showthread.php?3454-Map-Generator-Please-Critiqu
 https://forums.unrealengine.com/showthread.php?7593-Map-Generator-2-0-Please-Critique  
 https://www.youtube.com/watch?v=IW3kS6TBqPY  
 
+Procedural Generation Algorithms -  
 http://www.reddit.com/r/gamedev/comments/2lyqki/three_techniques_to_procedurally_generate/  
 http://natureofcode.com/book/chapter-7-cellular-automata/  
 
