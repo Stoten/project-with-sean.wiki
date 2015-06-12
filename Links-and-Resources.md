@@ -20,7 +20,7 @@ https://www.youtube.com/playlist?list=PLTfMG1EpxB2di3vuPRuZ7KAJPEvrrV9AU
 ### Random Map Generation  
 
 https://forums.unrealengine.com/showthread.php?3454-Map-Generator-Please-Critique  
-https://forums.unrealengine.com/showthread.php?7593-Map-Generator-2-0-Please-Critique
+https://forums.unrealengine.com/showthread.php?7593-Map-Generator-2-0-Please-Critique  
 https://www.youtube.com/watch?v=IW3kS6TBqPY  
 
 ### Documentation
