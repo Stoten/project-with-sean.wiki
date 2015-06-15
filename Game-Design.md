@@ -2,9 +2,13 @@
 
 3 Factions, 3 Heroes each, 5 units each
 
+**Factions:**  
 cyborgs/robots  
 necromancers/undead  
 chemical experimentation  
+
+**Heroes:**
+space marine as a knight. (collapsible energy sword/lance and shield) 
 
 ###Image Resolutions
 
