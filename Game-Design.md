@@ -7,7 +7,7 @@ cyborgs/robots
 necromancers/undead  
 chemical experimentation  
 
-**Heroes:**
+**Heroes:**  
 space marine as a knight. (collapsible energy sword/lance and shield) 
 
 ###Image Resolutions
