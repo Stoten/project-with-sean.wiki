@@ -1,6 +1,6 @@
 **This Weeks Goals:**  
 Sean:  
-* Getting tiles onto the map  
+* Get tiles onto the map  
 * Grid-based movement  
 
 Steven: 
