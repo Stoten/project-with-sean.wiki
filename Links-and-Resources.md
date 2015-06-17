@@ -32,6 +32,9 @@ Procedural Generation Algorithms -
 http://www.reddit.com/r/gamedev/comments/2lyqki/three_techniques_to_procedurally_generate/  
 http://natureofcode.com/book/chapter-7-cellular-automata/  
 
+Unreal Procedural Generation example -
+https://wiki.unrealengine.com/Videos/Player?series=PLZlv_N0_O1ga0aV9jVqJgog0VWz1cLL5f&video=mI7eYXMJ5eI&utm_source=launcher&utm_medium=ue&utm_campaign=uelearn
+
 ### Documentation
 
 https://docs.unrealengine.com/latest/INT/Programming/  
