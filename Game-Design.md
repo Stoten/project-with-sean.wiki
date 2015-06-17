@@ -8,10 +8,11 @@
 * chemical experimentation  
 
 **Heroes:**  
-* space marine as a knight (collapsible energy sword/lance and shield) 
+* Space Marine as a knight (collapsible energy sword/lance and shield) 
 
 **Monsters:**
 * Skeletons  
+* Slimes
 
 ###Image Resolutions
 
