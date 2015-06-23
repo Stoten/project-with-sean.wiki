@@ -42,4 +42,8 @@ https://docs.unrealengine.com/latest/INT/Programming/
 ### Art  
 
 Tile Maps - https://www.youtube.com/watch?v=MFvsRvo_78Y  
+  
+Sprite Sheets -  
+* https://www.codeandweb.com/what-is-a-sprite-sheet 
+* https://www.codeandweb.com/what-is-a-sprite-sheet-performance  
 
