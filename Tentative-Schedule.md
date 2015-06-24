@@ -1,14 +1,9 @@
 **This Weeks Goals:**  
 Sean:  
-* Get tiles onto the map  
-* Grid-based movement  
+* Grid-based movement
 
 Steven: 
-* Resolve scaling issue  
-* Add 6 more tile options  
-* Add 2 monsters  
-* Add 1 hero  
-* Add 1 town
+* Hero movement animation
 
 ***
 
